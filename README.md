@@ -50,3 +50,50 @@ FreshMart_OOPS/
 
 ## Project Type
 Java OOPS Mini Project
+
+---
+
+## Screenshots
+
+The following screenshots demonstrate the working of the FreshMart Grocery Billing System.
+
+### Application Screenshots
+
+![Screenshot 1](screenshots/Screenshot%202026-12-01%20161856.png)
+
+![Screenshot 2](screenshots/Screenshot%202026-12-01%20162003.png)
+
+![Screenshot 3](screenshots/Screenshot%202026-12-01%20162057.png)
+
+![Screenshot 4](screenshots/Screenshot%202026-12-01%20162205.png)
+
+![Screenshot 5](screenshots/Screenshot%202026-12-01%20162243.png)
+
+![Screenshot 6](screenshots/Screenshot%202026-12-01%20162332.png)
+
+![Screenshot 7](screenshots/Screenshot%202026-12-01%20162413.png)
+
+![Screenshot 8](screenshots/Screenshot%202026-12-01%20162524.png)
+
+![Screenshot 9](screenshots/Screenshot%202026-12-01%20162610.png)
+
+![Screenshot 10](screenshots/Screenshot%202026-12-01%20162733.png)
+
+![Screenshot 11](screenshots/Screenshot%202026-12-01%20162752.png)
+
+![Screenshot 12](screenshots/Screenshot%202026-12-01%20162834.png)
+
+![Screenshot 13](screenshots/Screenshot%202026-12-01%20162900.png)
+
+![Screenshot 14](screenshots/Screenshot%202026-12-01%20162935.png)
+
+![Screenshot 15](screenshots/Screenshot%202026-12-01%20163132.png)
+
+![Screenshot 16](screenshots/Screenshot%202026-12-01%20163159.png)
+
+![Screenshot 17](screenshots/Screenshot%202026-12-01%20163246.png)
+
+![Screenshot 18](screenshots/Screenshot%202026-12-01%20163324.png)
+
+![Screenshot 19](screenshots/Screenshot%202026-12-01%20163554.png)
+
